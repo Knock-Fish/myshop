@@ -1,0 +1,54 @@
+/* 优化Element plus组件库默认样式*/
+// 修改el-menu菜单的边框、背景
+.el-menu {
+     .el-menu-item {
+          border-bottom: none;
+          background-color: transparent !important;
+          color: #fff;
+          font-size: 15px;
+          &:hover {
+               background-color: #32363b;
+          }
+     }
+     .el-sub-menu{
+          .el-sub-menu__title{
+               color: #fff !important;
+               &:hover{
+                    background-color: #32363b !important;
+               }
+          }
+          .el-menu--inline{
+               background-color: transparent !important;
+          }
+     }
+     // .is-opened{
+     //      background-color: #32363b;
+     // }
+
+     .is-active {
+          border: none !important;
+          background-color: #32363b !important;
+     }
+}
+
+
+// 修改el-breadcrumb的样式
+.el-breadcrumb__item {
+      cursor: pointer;
+     .el-breadcrumb__inner {
+          font-size: 13px;
+          padding: 0 10px;
+          border-radius: 5px;
+          color: #78809D;
+          &.is-link {
+               font-weight: normal !important;
+          }
+
+          &:hover {
+               background-color: #f0f0f0;
+          }
+     }
+     .el-breadcrumb__separator{
+          margin: 0 2px;
+     }
+}

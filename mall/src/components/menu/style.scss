@@ -1,0 +1,56 @@
+@use '@styles/variables.scss' as *;
+
+.el-menu {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    z-index: 10000;
+    overflow: hidden;
+    background-color: #545c64;
+
+    .el-menu-item {
+        color: #ffffff;
+    }
+
+    .logo {
+        display: flex;
+        height: 60px;
+        font-size: 20px;
+        font-weight: bold;
+        color: #ffffff;
+        justify-content: center;
+        align-items: center;
+
+        img {
+            width: 36px;
+            height: 36px;
+        }
+
+        p {
+            margin-left: 10px;
+        }
+    }
+}
+.modal{
+    position: fixed;
+    background-color: rgba($color: #000000, $alpha: 0.5);
+    z-index: 800;
+}
+@media screen and (max-width: $menu-medium) {
+    .el-menu--collapse {
+        width: 0px;
+    }
+    .modal{
+        width: 100vw;
+        height: 100vh;
+    }
+}
+@media screen and (min-width: $menu-larger) {
+    .el-menu--collapse {
+        width: 70px;
+    }
+}
+.el-menu:not(.el-menu--collapse) {
+    width: 240px;
+}

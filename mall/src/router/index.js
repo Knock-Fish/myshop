@@ -1,0 +1,13 @@
+import { createRouter, createWebHistory } from 'vue-router'
+import { staticRoutes } from "./routes/staticRoutes"
+// 创建路由实例
+export const router = createRouter({
+    history: createWebHistory(),
+    routes: staticRoutes
+})
+
+
+// 初始化路由
+export function initRouter(app) {
+    app.use(router)
+}
