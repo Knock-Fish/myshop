@@ -127,3 +127,22 @@ npm install
 npm run dev
 ```
 
+# 运行页面
+
+![](https://github.com/Knock-Fish/myshop/blob/master/images/1.png?raw=true)
+
+![](https://github.com/Knock-Fish/myshop/blob/master/images/2.png?raw=true)
+
+![](https://github.com/Knock-Fish/myshop/blob/master/images/3.png?raw=true)
+
+![](https://github.com/Knock-Fish/myshop/blob/master/images/4.png?raw=true)
+
+![](https://github.com/Knock-Fish/myshop/blob/master/images/5.png?raw=true)
+
+![](https://github.com/Knock-Fish/myshop/blob/master/images/6.png?raw=true)
+
+![](https://github.com/Knock-Fish/myshop/blob/master/images/7.png?raw=true)
+
+![](https://github.com/Knock-Fish/myshop/blob/master/images/8.png?raw=true)
+
+![](https://github.com/Knock-Fish/myshop/blob/master/images/9.png?raw=true)
